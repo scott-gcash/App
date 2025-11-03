@@ -4,6 +4,8 @@ gcp.env
 
 # Google Cloud credentials
 focus-cairn-476401-n3-18230d8240ac.json
+focus-cairn-476401-n3-18230d8240ac.txt
+gcp.txt
 
 # Dependencies
 node_modules/
