@@ -1,0 +1,31 @@
+# Environment files
+.env
+gcp.env
+
+# Google Cloud credentials
+focus-cairn-476401-n3-18230d8240ac.json
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Database
+database.sqlite
+*.db
+
+# Build files
+frontend/build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
